@@ -209,7 +209,8 @@
 ["shellfuncs","Shell funcs for your pinguin","August 02,2026",""],
 ["some_shell_funcs2","Shell funcs for your pinguin 2","September 01,2026",""],
 ["shellfuncs3","Shell funcs for your pinguin 3","October 01,2026","encrypt"],
-["hellxcb_new","What's new in hellxcb","November 01,2026","hellxcb"]
+["hellxcb_new","What's new in hellxcb","November 01,2026","hellxcb"],
+["gentoo_network","Gentoo cli network","December 02,2026","gentoo"]
   ];
 
   w.metaPool = Object.freeze(metaPool);
